@@ -1,33 +1,29 @@
-# Reiman Alfonso Azcuy — Personal Portfolio
+# Reiman Alfonso Azcuy — Professional Portfolio
 
-Portafolio profesional bilingüe (ES/EN), responsive, estático y listo para GitHub Pages. Incluye seis proyectos públicos de GitHub, perfil académico y profesional, stack, experiencia y contacto.
+Portafolio bilingüe (ES/EN), responsive, con enfoque en Computer Vision, Deep Learning, GeoAI e ingeniería de software.
 
-## Cómo verlo localmente
+**Sitio:** https://reimanrey93.github.io/
 
-Abre `index.html` directamente en el navegador. No requiere instalaciones ni compilación.
+## Proyectos seleccionados
 
-## Publicar en GitHub Pages
+| Proyecto | Área |
+|---|---|
+| [MetalVisionAI](https://github.com/reimanrey93/MetalVisionAI) | Inspección visual industrial; prototipo con replay de imágenes estáticas |
+| [PrithviWetlandBurn](https://github.com/reimanrey93/PrithviWetlandBurn) | Segmentación de incendios con modelos fundacionales |
+| [SardiniaFireAI](https://github.com/reimanrey93/SardiniaFireAI) | Reconstrucción retrospectiva de incendios |
+| [GeoNDVI-API](https://github.com/reimanrey93/GeoNDVI-API) | API geoespacial y procesamiento de Sentinel-2 |
+| [Aerial Cattle Detection](https://github.com/reimanrey93/CowConterDL) | Detección de ganado con YOLOv8 |
 
-1. En GitHub crea un repositorio **público** llamado `reimanrey93.github.io` (si está disponible).
-2. El sitio está integrado en un solo archivo `index.html`; no requiere CSS o JavaScript externos.
-3. En **Settings → Pages → Build and deployment**, elige **Deploy from a branch**, rama `main`, carpeta `/(root)` y guarda.
-4. La dirección esperada será `https://reimanrey93.github.io/` cuando GitHub Pages termine el despliegue.
+La sección de investigación incluye un enlace adicional a los experimentos de recuperación post-fuego. La selección es editorial, no un inventario de repositorios.
 
-También puedes usar un repositorio llamado `portfolio` y alojarlo en `https://reimanrey93.github.io/portfolio/` siguiendo las mismas opciones.
+## Desarrollo y publicación
 
-## Cambios recomendados antes de publicar
+- Abrir `index.html` en un navegador. No requiere instalación ni compilación.
+- GitHub Pages: Settings → Pages → Deploy from a branch → `main`, `/(root)`.
+- El HTML, CSS, los datos de proyectos y las traducciones se mantienen en `index.html`.
+- Las métricas de MetalVisionAI corresponden al test de Severstal y al benchmark local en RTX 3090; no constituyen validación en una línea de producción real.
+- La foto utiliza el avatar público de GitHub. Las tipografías se cargan desde Google Fonts con alternativas locales.
+- El enlace de LinkedIn sigue siendo una búsqueda por nombre; sustituirlo por el perfil confirmado cuando esté disponible.
+- Añadir publicaciones y DOI únicamente cuando estén confirmados.
 
-- **Contacto:** sustituir el enlace de búsqueda de LinkedIn por tu perfil real, y agregar un correo profesional si deseas hacerlo público. No se inventaron datos de contacto.
-- **Fotografía:** la imagen se carga directamente desde `https://github.com/reimanrey93.png?size=600`. Si prefieres evitar dependencia externa, guarda una copia de tu foto como `profile.jpg` y cambia `src` en `index.html`.
-- **Publicaciones:** agregar DOI/enlaces confirmados cuando estén listos.
-- **Datos académicos:** revisar afiliación, títulos, cronología y presentación pública antes de compartir.
-- **Proyectos:** cambia la selección, descripciones y enlaces desde la constante `projects` dentro de `index.html`.
-- **Traducciones:** se editan en `translations` dentro de `index.html`.
-
-## Tecnologías
-
-HTML5 · CSS3 · JavaScript sin dependencias · Google Fonts · GitHub Pages
-
-## Créditos de datos
-
-Los proyectos enlazados son repositorios públicos de https://github.com/reimanrey93. La fotografía proviene del avatar público de GitHub. La información profesional proviene del contexto aportado por el propietario del portafolio.
+HTML5 · CSS3 · JavaScript · GitHub Pages
