@@ -19,6 +19,10 @@ Portafolio bilingüe (ES/EN), responsive, centrado en Computer Vision, Deep Lear
 
 Los proyectos privados se presentan únicamente mediante descripciones generales y sin enlaces inaccesibles al visitante. La selección complementaria incluye FREYR-Labeler, Sales Analytics LLM API y experimentos de recuperación post-fuego. No es un inventario completo de repositorios.
 
+## Casos de estudio e investigación
+
+Cada proyecto dispone de una ficha bilingüe con el problema, la solución, los resultados o evidencia disponible, y sus limitaciones. Los proyectos públicos incluyen enlaces al código y a documentación técnica cuando existe. La vista previa de PrithviWetlandBurn proviene del propio repositorio; no es una captura de una predicción validada. La sección de investigación distingue humedad del suelo, incendios y combustible vegetal, y recuperación post-fuego.
+
 ## Desarrollo y publicación
 
 - Abrir `index.html` en un navegador; no requiere instalación ni compilación.
